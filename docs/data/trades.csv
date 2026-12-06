@@ -1,2 +1,2 @@
 exit_utc,entry_utc,engine,coin,side,qty,entry,exit,hold_h,notional_usd,pnl_usd,pnl_pct,r_multiple,exit_reason
-
+2026-12-06 12:39,2026-12-03 13:18,triple_screen,DOGEUSDT,short,1200.385584,0.05387,0.04891,71.35,64.664771,5.8429,9.036,0.95,STOP
