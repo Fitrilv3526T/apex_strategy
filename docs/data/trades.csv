@@ -1,3 +1,4 @@
 exit_utc,entry_utc,engine,coin,side,qty,entry,exit,hold_h,notional_usd,pnl_usd,pnl_pct,r_multiple,exit_reason
 2026-12-06 12:39,2026-12-03 13:18,triple_screen,DOGEUSDT,short,1200.385584,0.05387,0.04891,71.35,64.664771,5.8429,9.036,0.95,STOP
 2026-12-09 23:52,2026-11-21 16:04,dual_momentum,BTCUSDT,short,0.000902,59862.79,50525.47,439.79,54.01239,8.3326,15.427,1.39,STOP
+2026-12-18 02:38,2026-11-21 16:04,band_walk,AVAXUSDT,short,4.304411,6.59,5.911,634.56,28.366072,2.8743,10.133,0.48,SIG MIDBAND
