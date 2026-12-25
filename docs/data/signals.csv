@@ -1,4 +1,22 @@
 time_utc,engine,coin,action,note
+2026-12-25 00:50,supertrend_flip,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,supertrend_flip,XRPUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,supertrend_flip,SOLUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,supertrend_flip,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,supertrend_flip,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,btc_breakout_follow,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,btc_breakout_follow,SOLUSDT,ENTER_SHORT,"$34 @ 61.3100, stop 72.4271 (-18.13%, risk $6.21)"
+2026-12-25 00:50,btc_breakout_follow,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,btc_breakout_follow,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,golden_cross,ADAUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,golden_cross,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,golden_cross,XRPUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,golden_cross,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
+2026-12-25 00:50,golden_cross,BTCUSDT,ENTER_SHORT,"$30 @ 49399.3, stop 59664.8 (-20.78%, risk $6.21)"
+2026-12-25 00:50,dual_momentum,LINKUSDT,EXIT,SIG SIGNAL short @ 7.93300 -> +$0.46 (0.88%)
+2026-12-25 00:50,dual_momentum,BTCUSDT,EXIT,SIG SIGNAL short @ 49399.3 -> $-0.79 (-2.19%)
+2026-12-25 00:50,dual_momentum,SOLUSDT,EXIT,SIG SIGNAL short @ 61.3100 -> +$5.26 (12.43%)
+2026-12-25 00:50,-,-,DAY_ROLL,"new UTC day, baseline $1035.74"
 2026-12-24 20:38,supertrend_flip,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
 2026-12-24 20:38,supertrend_flip,XRPUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
 2026-12-24 20:38,supertrend_flip,SOLUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
@@ -381,21 +399,3 @@ time_utc,engine,coin,action,note
 2026-12-20 11:14,supertrend_flip,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
 2026-12-20 11:14,btc_breakout_follow,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
 2026-12-20 11:14,btc_breakout_follow,SOLUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,btc_breakout_follow,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,btc_breakout_follow,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,golden_cross,ADAUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,golden_cross,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,golden_cross,XRPUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,golden_cross,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,golden_cross,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,dual_momentum,AVAXUSDT,SKIP_MAX_OPEN,8/8 positions
-2026-12-20 11:14,dual_momentum,LINKUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,dual_momentum,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,dual_momentum,SOLUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,dual_momentum,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 11:14,dual_momentum,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 05:46,supertrend_flip,BNBUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 05:46,supertrend_flip,XRPUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 05:46,supertrend_flip,SOLUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 05:46,supertrend_flip,ETHUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
-2026-12-20 05:46,supertrend_flip,BTCUSDT,SKIP_SYMBOL_BUSY,one net position per symbol across engines
